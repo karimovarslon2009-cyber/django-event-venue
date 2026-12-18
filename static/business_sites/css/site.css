@@ -1,0 +1,20 @@
+/* To‘yxona va tadbirlar zali: tantanali kecha: to‘q bordo fon, oltin chiziqlar, Cinzel bosh harfli sarlavhalari va Hanken Grotesk matni; bosh sahifada mehmon soniga qarab chiziladigan zal rejasi. */
+.groups{display:flex;flex-wrap:wrap;gap:28px 20px;align-items:flex-start}.groups .group{flex:1 1 240px}.groups .group:has(.item+.item){flex-basis:500px}.groups .group+.group{margin-top:0}.groups .items{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+:root{--bg:#faf6f0;--surface:#fff;--ink:#2b0e15;--muted:#6e5a5e;--line:#e8dcd0;--gold:#c9a227;--wine:#4a0f1c;--radius:4px;--btn-radius:2px;--display:"Cinzel",Georgia,serif;--body:"Hanken Grotesk",system-ui,sans-serif}
+h1,h2{font-weight:700;letter-spacing:.01em}h1{font-size:clamp(2.1rem,4.2vw,3.5rem);line-height:1.12}
+.hero{background:radial-gradient(ellipse at 20% 0,#8a2a3d,transparent 60%),var(--wine);color:#f8ece0;border-bottom:3px solid var(--gold)}
+.hero-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,60px);align-items:center;padding-block:clamp(40px,6vw,90px)}
+.hero-copy{display:grid;gap:20px}.hero .lead{color:#e3cdc0}
+.hall{background:#2b0a12;border:1px solid var(--gold);padding:22px;display:grid;gap:14px;outline:1px solid #c9a22755;outline-offset:6px}
+.slider{display:grid;gap:8px;font-weight:600}.slider output{font:700 1.6rem var(--display);color:var(--gold)}
+.slider input{accent-color:var(--gold);width:100%;min-height:32px}
+.hall svg{width:100%;height:auto;display:block}.room{fill:#3a0f19;stroke:var(--gold);stroke-width:1.5}.stage{fill:var(--gold)}
+.hall circle{fill:#f8ece0;stroke:var(--gold);stroke-width:1.5}
+.hall-sum b{color:var(--gold)}.hall .btn{background:var(--gold);color:var(--ink)}
+.items{grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}.group-title{font-family:var(--display);font-size:1.5rem;color:var(--accent)}
+.item{background:var(--surface);border:1px solid var(--line);padding:22px;display:grid;gap:6px;align-content:start;position:relative}
+.item::before{content:"";position:absolute;inset:6px;border:1px solid #c9a22766;pointer-events:none}
+.item-name{font:700 1.25rem var(--display);color:var(--accent)}.item-meta{color:var(--gold);font-weight:600}.item-price{font-weight:600;font-size:1.1rem}.item-link{color:var(--accent);position:relative}
+.visit{background:var(--wine);color:#f8ece0}.visit dt{color:#d4b8a8}.visit a:not(.btn){color:#fff}.visit .btn{background:var(--gold);color:var(--ink)}.foot{background:#1d070c}
+.form{background:#fff;border:1px solid var(--line);padding:clamp(20px,3vw,34px)}
+@media(max-width:900px){.hero-in{grid-template-columns:minmax(0,1fr)}}

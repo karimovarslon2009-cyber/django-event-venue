@@ -1,0 +1,26 @@
+{% extends "business_sites/base.html" %}
+{% load static %}
+{% block title %}{{ site.title }}: {{ site.hero }}{% endblock %}
+{% block content %}
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <h1>{{ site.hero }}</h1>
+      <p class="lead">{{ site.description }}</p>
+    </div>
+    <form class="hall" data-hall method="get" action="{% url 'contact' %}">
+      <label class="slider"><span>Mehmonlar soni: <output data-hall-n>200</output></span><input type="range" name="guests" min="20" max="400" step="10" value="200"></label>
+      <svg viewBox="0 0 400 240" aria-hidden="true"><rect x="4" y="4" width="392" height="232" rx="10" class="room"/><rect x="150" y="12" width="100" height="22" rx="4" class="stage"/><g data-hall-tables></g></svg>
+      <p class="hall-sum" aria-live="polite"><b data-hall-room></b> <span data-hall-tables-n></span></p>
+      <input type="hidden" name="venue_type" data-hall-type>
+      <button class="btn" type="submit">Shu sonda so‘rov yuborish</button>
+    </form>
+  </div>
+</section>
+<section class="wrap block">
+  <div class="block-head"><h2>Zallar va xizmatlar</h2><p>Narxlar bir kishi uchun yoki tadbir uchun.</p></div>
+  <div class="groups">{% include "business_sites/_items.html" %}</div>
+</section>
+{% include "business_sites/_faq.html" %}
+{% include "business_sites/_visit.html" %}
+{% endblock %}
